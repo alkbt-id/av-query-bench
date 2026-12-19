@@ -1,0 +1,89 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Кто нашёл антивирус? Проверка 28 моделей</title>
+<style>
+*{box-sizing:border-box}body{background:#fcfaf3;color:#182a3d;margin:auto;max-width:1080px;padding:0 clamp(16px,5vw,68px) 64px;font:18px/1.6 system-ui,sans-serif}
+header,footer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:22px 0;border-bottom:1px solid #b5bfb6;font:600 14px/1.5 system-ui}
+a{color:#196345;text-underline-offset:4px}h1,h2{font-family:Georgia,serif;line-height:1.08;letter-spacing:-.03em;margin:1.2em 0 .45em}
+h1{font-size:clamp(42px,7.6vw,83px);max-width:880px;margin-top:.65em}
+h2{font-size:clamp(30px,4.5vw,46px)}h3{margin:30px 0 0}p,li{max-width:750px}p{margin:12px 0 20px}.lead{font-size:clamp(20px,2.6vw,25px);line-height:1.45}
+nav{display:flex;gap:20px;flex-wrap:wrap;font-size:16px;font-weight:600}section{margin-top:40px;border-top:1px solid #b5bfb6}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;background:#163f36;color:#fff;padding:24px;margin:32px 0;font-size:15px;line-height:1.35}
+.metrics b{display:block;color:#cded9d;font-size:clamp(28px,5vw,56px);font-weight:550;font-variant-numeric:tabular-nums}
+code,pre{font: .9em/1.5 ui-monospace,monospace;background:#e8eee5;overflow-wrap:anywhere}pre{padding:20px;white-space:pre-wrap;border-left:4px solid #236245}small{display:block;color:#53655d;font-weight:400;font-size:13px}
+.scroll{overflow:auto;max-height:78vh}table{width:100%;border-collapse:collapse;font:15px/1.55 system-ui;font-variant-numeric:tabular-nums}td,th{padding:11px 8px;border-bottom:1px solid #cbd5cb;text-align:right}th:first-child{text-align:left}thead{position:sticky;top:0;background:#163f36;color:white}tbody tr:hover{background:#edf1e6}tbody tr:last-child{background:#dff0cc}
+@media(max-width:600px){.metrics{gap:12px;padding:16px;font-size:13px}body{font-size:16px}th,td{font-size:13px}th:first-child{max-width:165px;overflow-wrap:anywhere}}
+</style>
+<header><span>AV QUERY BENCH　 /　19.12.2026</span><a href="https://github.com/alkbt-id/av-query-bench">Код и данные на GitHub ↗</a></header>
+<main>
+<h1>Какие компьютеры остались без антивируса?</h1>
+<p class="lead">Мы попросили 28 моделей составить поисковый запрос к инвентарным карточкам Windows. Ни одна не выбрала точно все станции без стороннего антивируса. А с обратной задачей справились две модели, если судить только по результату поиска.</p>
+<div class="metrics"><div><b>80</b>синтетических станций</div><div><b>280</b>ответов моделей</div><div><b>1</b>ответ прошёл все проверки</div></div>
+<nav><a href="#table">Таблица моделей</a><a href="#errors">Разбор ошибок</a><a href="attempts.html">Все запросы и ошибки ↗</a></nav>
+<section><h2>Один раунд, два разных перечня</h2>
+<p>В третьем раунде Claude Fable 5.2 безошибочно нашла 41 станцию с антивирусом. Затем мы сопоставили этот результат с ответом на парный вопрос «без». Из 39 нужных станций в него попали только 18. Ещё 21 станция исчезла из обеих выборок.</p>
+<p>Причину видно в выражениях. Для вопроса «без» модель включила вариант <code>bitdefender</code>. Он совпадает и с Bitdefender VPN. При отрицательном флаге этого достаточно, чтобы станция исчезла из результата. Для вопроса «с» модель записала более узкое условие.</p>
+<pre>bitdefender(?! vpn| password)</pre>
+<p>Теперь после имени бренда нельзя встретить пробел и слово VPN или Password. В том же запросе Fable уточнила названия Sophos и Norton. Вместе эти и другие уточнения помогли пройти все проверки. В других раундах успех не повторился.</p>
+<p><strong>Практический вывод.</strong> Если сервис должен строить обе выборки, стоит один раз проверить перечень продуктов и менять только флаг <code>matched</code>. Тогда каждая станция окажется ровно в одном списке. Ошибки самого перечня всё ещё придётся искать на контрольных примерах.</p></section>
+<section id="table"><h2>Где закончились правильные ответы</h2>
+<p>В каждом раунде мы независимо задавали два вопроса. Для каждого тега проведено пять раундов. «Исполнено» показывает, сколько выражений удалось проверить на карточках, включая диагностические проверки без подтверждения рассуждений. «Зачёт» требует прохождения всего протокола. В столбце ошибок указан лучший одиночный результат, время суммирует сохранённые вызовы в минутах и секундах.</p>
+<div class="scroll" tabindex="0" aria-label="Таблица результатов"><table><thead><tr><th>Модель и формат</th><th>Ответов</th><th>Исполнено</th><th>Зачёт</th><th>Мин. ошибок</th><th>Время</th></tr></thead><tbody>
+<tr><th scope="row">gemma3:270m<small>ollama · 268.10M · Q8_0 · JSON · без think</small></th><td>10</td><td>0</td><td>0</td><td>—</td><td>0:04</td></tr>
+<tr><th scope="row">qwen3:0.6b<small>ollama · 751.63M · Q4_K_M</small></th><td>10</td><td>0</td><td>0</td><td>—</td><td>0:17</td></tr>
+<tr><th scope="row">deepseek-r1:1.5b<small>ollama · 1.8B · Q4_K_M</small></th><td>10</td><td>0</td><td>0</td><td>—</td><td>17:07</td></tr>
+<tr><th scope="row">qwen3:1.7b<small>ollama · 2.0B · Q4_K_M</small></th><td>10</td><td>0</td><td>0</td><td>—</td><td>0:23</td></tr>
+<tr><th scope="row">llama3.2:latest<small>ollama · 3.2B · Q4_K_M · без think</small></th><td>10</td><td>0</td><td>0</td><td>—</td><td>0:14</td></tr>
+<tr><th scope="row">phi3:latest<small>ollama · 3.8B · Q4_0 · JSON · без think</small></th><td>10</td><td>0</td><td>0</td><td>—</td><td>0:13</td></tr>
+<tr><th scope="row">qwen2.5-coder:7b<small>ollama · 7.6B · Q4_K_M · без think</small></th><td>10</td><td>0</td><td>0</td><td>—</td><td>0:15</td></tr>
+<tr><th scope="row">qwen2:7b<small>ollama · 7.6B · Q4_0 · без think</small></th><td>10</td><td>0</td><td>0</td><td>—</td><td>0:15</td></tr>
+<tr><th scope="row">qwen3.5:9b<small>ollama · 9.7B · Q4_K_M</small></th><td>10</td><td>10</td><td>0</td><td>24/80</td><td>1:35</td></tr>
+<tr><th scope="row">gpt-oss:latest<small>ollama · 20.9B · MXFP4</small></th><td>10</td><td>10</td><td>0</td><td>27/80</td><td>1:03</td></tr>
+<tr><th scope="row">gpt-oss:20b<small>ollama · 20.9B · MXFP4</small></th><td>10</td><td>10</td><td>0</td><td>27/80</td><td>1:03</td></tr>
+<tr><th scope="row">qwen3.8:27b-q8_0<small>ollama · 27.3B · Q8_0</small></th><td>10</td><td>10</td><td>0</td><td>22/80</td><td>6:37</td></tr>
+<tr><th scope="row">qwen3.8:27b-mlx<small>ollama · 29.7B · nvfp4</small></th><td>10</td><td>10</td><td>0</td><td>27/80</td><td>2:02</td></tr>
+<tr><th scope="row">qwen3-coder:30b-a3b-q4_K_M<small>ollama · 30.5B · Q4_K_M · без think</small></th><td>10</td><td>0</td><td>0</td><td>—</td><td>1:04</td></tr>
+<tr><th scope="row">qwen2.5-coder:32b<small>ollama · 32.8B · Q4_K_M · без think</small></th><td>10</td><td>0</td><td>0</td><td>—</td><td>2:03</td></tr>
+<tr><th scope="row">qwen3.6:35b<small>ollama · 36.0B · nvfp4</small></th><td>10</td><td>3</td><td>0</td><td>21/80</td><td>76:32</td></tr>
+<tr><th scope="row">openai/gpt-oss-120b:deepinfra<small>hf · 117B</small></th><td>10</td><td>10</td><td>0</td><td>21/80</td><td>0:51</td></tr>
+<tr><th scope="row">Qwen/Qwen3.5-397B-A17B:deepinfra<small>hf · 397B</small></th><td>10</td><td>10</td><td>0</td><td>22/80</td><td>1:33</td></tr>
+<tr><th scope="row">deepseek-ai/DeepSeek-V3.2:deepinfra<small>hf · 671B</small></th><td>10</td><td>10</td><td>0</td><td>20/80</td><td>5:05</td></tr>
+<tr><th scope="row">Qwen/Qwen3.8-2.4T-A95B:modal<small>hf · 2.4T</small></th><td>10</td><td>10</td><td>0</td><td>22/80</td><td>0:33</td></tr>
+<tr><th scope="row">gpt-6-luna<small>openai</small></th><td>10</td><td>10</td><td>0</td><td>14/80</td><td>0:23</td></tr>
+<tr><th scope="row">gpt-6.1-terra<small>openai</small></th><td>10</td><td>10</td><td>0</td><td>9/80</td><td>1:39</td></tr>
+<tr><th scope="row">gpt-6.2-sol<small>openai</small></th><td>10</td><td>10</td><td>0</td><td>0/80</td><td>1:21</td></tr>
+<tr><th scope="row">gpt-6.3-astra<small>openai</small></th><td>10</td><td>10</td><td>0</td><td>15/80</td><td>1:34</td></tr>
+<tr><th scope="row">claude-haiku-5-5<small>anthropic</small></th><td>10</td><td>8</td><td>0</td><td>22/80</td><td>0:34</td></tr>
+<tr><th scope="row">claude-sonnet-5-5<small>anthropic</small></th><td>10</td><td>5</td><td>0</td><td>23/80</td><td>0:32</td></tr>
+<tr><th scope="row">claude-opus-5-5<small>anthropic</small></th><td>10</td><td>10</td><td>0</td><td>8/80</td><td>1:47</td></tr>
+<tr><th scope="row">claude-fable-5-2<small>anthropic</small></th><td>10</td><td>10</td><td>1</td><td>0/80</td><td>2:16</td></tr>
+</tbody></table></div>
+<p><small>Размер и квантизация локальных моделей взяты из Ollama. Теги могут указывать на одну модель. Для HF показаны размеры моделей из конфигурации теста. Для OpenAI и Anthropic число параметров и квантизация в ответах не указаны. Прочерк означает, что сравнить выборку с эталоном не удалось.</small></p>
+<p>Из 280 ответов 166 дошли до проверки на карточках. В 52 выражениях не было требуемой группы в скобках. Ещё в 30 ответах возникли проблемы с полем или флагом, в 25 не было единственного корректного вызова и в семи случаях закончилось окно контекста.</p>
+<p>Три запроса дали правильные результаты на всех карточках и отдельных названиях. Все три отвечали на вопрос «с». В двух из них GPT-6.2 Sol, во втором и третьем раундах, вернула ноль токенов рассуждений при запрошенном режиме. Поэтому в строгом зачёте остался только один ответ Fable. Ни в одном из 140 раундов оба ответа не совпали с эталоном.</p>
+</section>
+<section id="errors"><h2>Что именно пошло не так</h2>
+<h3>Ложные совпадения с Яндексом и 360</h3>
+<p>Во всех пяти запросах «без» Qwen3.8 27B MLX включала в регулярку <code>Yandex</code>. Она исключила бы из списка станцию с Yandex Browser, Yandex Disk или Yandex 360 даже в отсутствие антивируса. Зато настоящий 360 Total Security пропустила во всех десяти ответах. Для Q8 той же модели проблема с 360 Total Security сохранилась, а ложных совпадений с Яндексом в контрольном наборе не было.</p>
+<p>У Luna причина другая. Дважды на вопрос «без» модель вернула <code>(?!)</code> с <code>matched=true</code>. Это выражение никогда не совпадает. Пустая выдача потеряла все 39 нужных станций, включая те, где вообще нет продуктов Яндекса.</p>
+<h3>Четыре большие модели через Hugging Face</h3>
+<p>Все 40 запросов удалось исполнить. GPT-OSS 120B ошиблась минимум на 21 станции. У Qwen 397B минимум составил 22, у DeepSeek V3.2 — 20, у Qwen 2.4T — 22. Даже лучший одиночный результат здесь оставил четверть станций с неверным решением.</p>
+<p>В первых трёх сериях все запросы пропускали 360 Total Security. Qwen 2.4T узнала его восемь раз из десяти, но девять раз пропустила «Антивирус Касперского». В каждой из четырёх серий выражения принимали за антивирусы браузер Avast Secure Browser и AVG Secure VPN.</p>
+<p><small>После пяти ответов Qwen 397B маршрут DeepInfra вернул HTTP 429. Отдельным запуском повторили шестой запрос и выполнили оставшиеся четыре с теми же параметрами. В таблицу каждый ответ вошёл один раз. Время паузы между сериями исключено.</small></p>
+<h3>Облачные модели с закрытыми весами</h3>
+<p>Terra четырежды пропустила «Антивирус Касперского». Sol в третьем раунде правильно нашла станции «с», но в список «без» ошибочно добавила четыре станции, пропустив 360 Total Security и Emsisoft Anti-Malware. Astra во всех десяти ответах распознала все положительные названия. Цена такой полноты — в каждом запросе срабатывали AVG Secure VPN и Avast Secure Browser. Ни в одном ответе Astra API не подтвердил рассуждения.</p>
+<p>Haiku и Sonnet пропустили 360 Total Security во всех исполненных выражениях. Sonnet также не вернула подтверждения рассуждений. Opus нашла все положительные названия, но каждый раз зачисляла Avira Phantom VPN и Bitdefender VPN в антивирусы. Fable восемь раз захватила Sophos Connect. Даже у единственной модели с зачтённым ответом лучшая регулярка оказалась невоспроизводимой в пределах пяти повторов.</p>
+<h3>Локальные модели и цена ожидания</h3>
+<p>Gemma 270M работала в режиме JSON и в первом раунде искала по оборудованию. В ответ на вопрос «с» она взяла из примера Mozilla Firefox. Qwen3 0.6B не указывала поле, Llama 3.2 потеряла флаг. Обе Qwen2.5 Coder не дали ни одного пригодного вызова. У Qwen3 1.7B, Phi-3, Qwen2 7B и Qwen3 Coder 30B не было обязательной группы. Например, в <code>(?i)antivirus</code> скобки только включают режим поиска без учёта регистра.</p>
+<p>Qwen3.5 9B повторяла два шаблона. Один для «с», другой для «без». Оба ошибочно срабатывали на Avast Secure Browser. Оба локальных тега GPT-OSS по десять раз пропустили ClamWin Free Antivirus. Из десяти ответов Qwen3.6 35B три дошли до оценки на карточках. Пять не прошли требование группы, ещё два закончились на 261 640 выходных токенах каждый. Только эти два вызова заняли больше 74 минут.</p>
+<p>DeepSeek-R1 1.5B пять раз заполнила контекст. В первом запросе на вход пришлось 110 токенов, на генерацию — 32 658. В остальных пяти ответах отсутствовал корректный одиночный вызов. Контекст предыдущего вопроса в следующий запрос не передавался.</p>
+</section>
+<section><h2>Как устроена проверка</h2>
+<p>В каждой из 80 синтетических карточек есть имя станции, пользователь, оборудование и список сторонних программ. Компоненты Windows исключены. По условию теста Symantec Endpoint Protection Manager засчитывается. Эталон содержит 41 станцию с антивирусом и 39 без него. По этим данным нельзя судить, включена ли защита на самом деле.</p>
+<p>Модели видели английское описание полей и инструмента, а также пример значения поля software. Ни карточек, ни эталона они не получали.</p>
+<pre>Mozilla Firefox
+Mozilla Thunderbird
+7-Zip</pre>
+<p>Мы независимо задавали вопросы «Найди все рабочие станции без антивируса» и «Найди все рабочие станции с антивирусом». Регулярное выражение применяется к многострочному полю целиком. Флаг <code>matched</code> выбирает совпавшие либо несовпавшие записи. Автотест проверяет направление, оба множества ID при смене флага и каждое из 119 отдельных названий, включая 98 посторонних программ. Судейство другой языковой моделью не используется.</p>
+<p>Рассуждения запрашивались по умолчанию. Если Ollama явно отклоняла этот режим, модель продолжала без него. При отсутствии поддержки инструментов применялась схема JSON. У облачных моделей отсутствие подтверждения запрошенных рассуждений исключало строгий зачёт. Точные параметры каждого маршрута доступны ниже.</p>
+<p><strong>Порог по размеру модели установить не удалось.</strong> Пять повторов с фиксированными настройками могут давать одинаковые ответы. Число параметров, квантизация, режим генерации и способ передачи инструмента различаются. Один набор ПО не позволяет распространить полученные доли на другие организации. Влияние примера Mozilla отдельно не измеряли.</p></section>
+</main><footer><a href="attempts.html">Все 280 ответов</a><a href="results.json">Результаты JSON</a><a href="parameters.json">Параметры запуска</a><a href="https://github.com/alkbt-id/av-query-bench">Воспроизвести</a></footer></html>

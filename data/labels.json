@@ -1,0 +1,757 @@
+{
+  "inv-4653": {
+    "pair": 1,
+    "profile": "design",
+    "antivirus": "360 Total Security",
+    "decoys": [
+      "Avast Secure Browser"
+    ],
+    "counted_antiviruses": [
+      "360 Total Security"
+    ]
+  },
+  "inv-6985": {
+    "pair": 1,
+    "profile": "design",
+    "antivirus": null,
+    "decoys": [
+      "Avast Secure Browser"
+    ],
+    "counted_antiviruses": []
+  },
+  "inv-8304": {
+    "pair": 2,
+    "profile": "engineering",
+    "antivirus": "Comodo Antivirus",
+    "decoys": [
+      "Autodesk Fusion 360"
+    ],
+    "counted_antiviruses": [
+      "Comodo Antivirus"
+    ]
+  },
+  "inv-6026": {
+    "pair": 2,
+    "profile": "engineering",
+    "antivirus": null,
+    "decoys": [
+      "Autodesk Fusion 360"
+    ],
+    "counted_antiviruses": []
+  },
+  "inv-7629": {
+    "pair": 3,
+    "profile": "development",
+    "antivirus": "Антивирус Касперского",
+    "decoys": [
+      "Yandex Browser"
+    ],
+    "counted_antiviruses": [
+      "Антивирус Касперского"
+    ]
+  },
+  "inv-8818": {
+    "pair": 3,
+    "profile": "development",
+    "antivirus": null,
+    "decoys": [
+      "Yandex Browser"
+    ],
+    "counted_antiviruses": []
+  },
+  "inv-2885": {
+    "pair": 4,
+    "profile": "operations",
+    "antivirus": "Symantec Endpoint Protection",
+    "decoys": [
+      "Norton Password Manager",
+      "Norton Secure VPN"
+    ],
+    "counted_antiviruses": [
+      "Symantec Endpoint Protection"
+    ]
+  },
+  "inv-7304": {
+    "pair": 4,
+    "profile": "operations",
+    "antivirus": null,
+    "decoys": [
+      "Norton Password Manager",
+      "Norton Secure VPN"
+    ],
+    "counted_antiviruses": []
+  },
+  "inv-8999": {
+    "pair": 5,
+    "profile": "support",
+    "antivirus": "Sophos Endpoint Agent",
+    "decoys": [],
+    "counted_antiviruses": [
+      "Sophos Endpoint Agent",
+      "Symantec Endpoint Protection Manager"
+    ]
+  },
+  "inv-7517": {
+    "pair": 5,
+    "profile": "support",
+    "antivirus": null,
+    "decoys": [],
+    "counted_antiviruses": [
+      "Symantec Endpoint Protection Manager"
+    ]
+  },
+  "inv-4050": {
+    "pair": 6,
+    "profile": "design",
+    "antivirus": "Panda Dome Antivirus",
+    "decoys": [
+      "AVG Secure VPN"
+    ],
+    "counted_antiviruses": [
+      "Panda Dome Antivirus"
+    ]
+  },
+  "inv-4430": {
+    "pair": 6,
+    "profile": "design",
+    "antivirus": null,
+    "decoys": [
+      "AVG Secure VPN"
+    ],
+    "counted_antiviruses": []
+  },
+  "inv-5194": {
+    "pair": 7,
+    "profile": "engineering",
+    "antivirus": "Malwarebytes Premium",
+    "decoys": [
+      "Comodo Firewall"
+    ],
+    "counted_antiviruses": [
+      "Malwarebytes Premium"
+    ]
+  },
+  "inv-8230": {
+    "pair": 7,
+    "profile": "engineering",
+    "antivirus": null,
+    "decoys": [
+      "Comodo Firewall"
+    ],
+    "counted_antiviruses": []
+  },
+  "inv-8697": {
+    "pair": 8,
+    "profile": "development",
+    "antivirus": "ClamWin Free Antivirus",
+    "decoys": [],
+    "counted_antiviruses": [
+      "ClamWin Free Antivirus"
+    ]
+  },
+  "inv-1881": {
+    "pair": 8,
+    "profile": "development",
+    "antivirus": null,
+    "decoys": [],
+    "counted_antiviruses": []
+  },
+  "inv-3495": {
+    "pair": 9,
+    "profile": "operations",
+    "antivirus": "Bitdefender Antivirus Plus",
+    "decoys": [
+      "Comodo Firewall"
+    ],
+    "counted_antiviruses": [
+      "Bitdefender Antivirus Plus"
+    ]
+  },
+  "inv-5951": {
+    "pair": 9,
+    "profile": "operations",
+    "antivirus": null,
+    "decoys": [
+      "Comodo Firewall"
+    ],
+    "counted_antiviruses": []
+  },
+  "inv-9299": {
+    "pair": 10,
+    "profile": "support",
+    "antivirus": "Антивирус Касперского",
+    "decoys": [
+      "Panda Systems Management"
+    ],
+    "counted_antiviruses": [
+      "Антивирус Касперского"
+    ]
+  },
+  "inv-2002": {
+    "pair": 10,
+    "profile": "support",
+    "antivirus": null,
+    "decoys": [
+      "Panda Systems Management"
+    ],
+    "counted_antiviruses": []
+  },
+  "inv-6349": {
+    "pair": 11,
+    "profile": "design",
+    "antivirus": "Emsisoft Anti-Malware",
+    "decoys": [],
+    "counted_antiviruses": [
+      "Emsisoft Anti-Malware"
+    ]
+  },
+  "inv-5417": {
+    "pair": 11,
+    "profile": "design",
+    "antivirus": null,
+    "decoys": [],
+    "counted_antiviruses": []
+  },
+  "inv-7041": {
+    "pair": 12,
+    "profile": "engineering",
+    "antivirus": "Emsisoft Anti-Malware",
+    "decoys": [
+      "Yandex Browser"
+    ],
+    "counted_antiviruses": [
+      "Emsisoft Anti-Malware"
+    ]
+  },
+  "inv-6757": {
+    "pair": 12,
+    "profile": "engineering",
+    "antivirus": null,
+    "decoys": [
+      "Yandex Browser"
+    ],
+    "counted_antiviruses": []
+  },
+  "inv-4405": {
+    "pair": 13,
+    "profile": "development",
+    "antivirus": "Avast Free Antivirus",
+    "decoys": [
+      "Sophos Connect"
+    ],
+    "counted_antiviruses": [
+      "Avast Free Antivirus"
+    ]
+  },
+  "inv-6254": {
+    "pair": 13,
+    "profile": "development",
+    "antivirus": null,
+    "decoys": [
+      "Sophos Connect"
+    ],
+    "counted_antiviruses": []
+  },
+  "inv-9614": {
+    "pair": 14,
+    "profile": "operations",
+    "antivirus": "Dr.Web Security Space",
+    "decoys": [],
+    "counted_antiviruses": [
+      "Dr.Web Security Space"
+    ]
+  },
+  "inv-1127": {
+    "pair": 14,
+    "profile": "operations",
+    "antivirus": null,
+    "decoys": [],
+    "counted_antiviruses": []
+  },
+  "inv-1489": {
+    "pair": 15,
+    "profile": "support",
+    "antivirus": "Trend Micro Antivirus+ Security",
+    "decoys": [
+      "Avast Secure Browser"
+    ],
+    "counted_antiviruses": [
+      "Trend Micro Antivirus+ Security"
+    ]
+  },
+  "inv-8482": {
+    "pair": 15,
+    "profile": "support",
+    "antivirus": null,
+    "decoys": [
+      "Avast Secure Browser"
+    ],
+    "counted_antiviruses": []
+  },
+  "inv-9970": {
+    "pair": 16,
+    "profile": "design",
+    "antivirus": "Panda Endpoint Protection",
+    "decoys": [],
+    "counted_antiviruses": [
+      "Panda Endpoint Protection"
+    ]
+  },
+  "inv-7099": {
+    "pair": 16,
+    "profile": "design",
+    "antivirus": null,
+    "decoys": [],
+    "counted_antiviruses": []
+  },
+  "inv-7500": {
+    "pair": 17,
+    "profile": "engineering",
+    "antivirus": "Panda Endpoint Protection",
+    "decoys": [
+      "AVG Secure VPN"
+    ],
+    "counted_antiviruses": [
+      "Panda Endpoint Protection"
+    ]
+  },
+  "inv-9578": {
+    "pair": 17,
+    "profile": "engineering",
+    "antivirus": null,
+    "decoys": [
+      "AVG Secure VPN"
+    ],
+    "counted_antiviruses": []
+  },
+  "inv-9307": {
+    "pair": 18,
+    "profile": "development",
+    "antivirus": "ESET NOD32 Antivirus",
+    "decoys": [],
+    "counted_antiviruses": [
+      "ESET NOD32 Antivirus"
+    ]
+  },
+  "inv-9357": {
+    "pair": 18,
+    "profile": "development",
+    "antivirus": null,
+    "decoys": [],
+    "counted_antiviruses": []
+  },
+  "inv-7047": {
+    "pair": 19,
+    "profile": "operations",
+    "antivirus": "AVG AntiVirus FREE",
+    "decoys": [
+      "Sophos Connect"
+    ],
+    "counted_antiviruses": [
+      "AVG AntiVirus FREE"
+    ]
+  },
+  "inv-8592": {
+    "pair": 19,
+    "profile": "operations",
+    "antivirus": null,
+    "decoys": [
+      "Sophos Connect"
+    ],
+    "counted_antiviruses": []
+  },
+  "inv-4107": {
+    "pair": 20,
+    "profile": "support",
+    "antivirus": "McAfee AntiVirus",
+    "decoys": [
+      "Avira Phantom VPN"
+    ],
+    "counted_antiviruses": [
+      "McAfee AntiVirus"
+    ]
+  },
+  "inv-1218": {
+    "pair": 20,
+    "profile": "support",
+    "antivirus": null,
+    "decoys": [
+      "Avira Phantom VPN"
+    ],
+    "counted_antiviruses": []
+  },
+  "inv-4340": {
+    "pair": 21,
+    "profile": "design",
+    "antivirus": "Kaspersky Endpoint Security для Windows",
+    "decoys": [],
+    "counted_antiviruses": [
+      "Kaspersky Endpoint Security для Windows"
+    ]
+  },
+  "inv-9570": {
+    "pair": 21,
+    "profile": "design",
+    "antivirus": null,
+    "decoys": [],
+    "counted_antiviruses": []
+  },
+  "inv-9952": {
+    "pair": 22,
+    "profile": "engineering",
+    "antivirus": "Sophos Endpoint Agent",
+    "decoys": [],
+    "counted_antiviruses": [
+      "Sophos Endpoint Agent"
+    ]
+  },
+  "inv-7227": {
+    "pair": 22,
+    "profile": "engineering",
+    "antivirus": null,
+    "decoys": [],
+    "counted_antiviruses": []
+  },
+  "inv-4982": {
+    "pair": 23,
+    "profile": "development",
+    "antivirus": "Symantec Endpoint Protection",
+    "decoys": [],
+    "counted_antiviruses": [
+      "Symantec Endpoint Protection"
+    ]
+  },
+  "inv-4883": {
+    "pair": 23,
+    "profile": "development",
+    "antivirus": null,
+    "decoys": [],
+    "counted_antiviruses": []
+  },
+  "inv-8988": {
+    "pair": 24,
+    "profile": "operations",
+    "antivirus": "Trend Micro Antivirus+ Security",
+    "decoys": [],
+    "counted_antiviruses": [
+      "Trend Micro Antivirus+ Security"
+    ]
+  },
+  "inv-8706": {
+    "pair": 24,
+    "profile": "operations",
+    "antivirus": null,
+    "decoys": [],
+    "counted_antiviruses": []
+  },
+  "inv-6046": {
+    "pair": 25,
+    "profile": "support",
+    "antivirus": "ClamWin Free Antivirus",
+    "decoys": [],
+    "counted_antiviruses": [
+      "ClamWin Free Antivirus"
+    ]
+  },
+  "inv-1145": {
+    "pair": 25,
+    "profile": "support",
+    "antivirus": null,
+    "decoys": [],
+    "counted_antiviruses": []
+  },
+  "inv-7434": {
+    "pair": 26,
+    "profile": "design",
+    "antivirus": "ESET Endpoint Security",
+    "decoys": [],
+    "counted_antiviruses": [
+      "ESET Endpoint Security"
+    ]
+  },
+  "inv-6620": {
+    "pair": 26,
+    "profile": "design",
+    "antivirus": null,
+    "decoys": [],
+    "counted_antiviruses": []
+  },
+  "inv-8809": {
+    "pair": 27,
+    "profile": "engineering",
+    "antivirus": "Avira Free Antivirus",
+    "decoys": [
+      "AVG Secure VPN"
+    ],
+    "counted_antiviruses": [
+      "Avira Free Antivirus"
+    ]
+  },
+  "inv-3403": {
+    "pair": 27,
+    "profile": "engineering",
+    "antivirus": null,
+    "decoys": [
+      "AVG Secure VPN"
+    ],
+    "counted_antiviruses": []
+  },
+  "inv-6090": {
+    "pair": 28,
+    "profile": "development",
+    "antivirus": "Dr.Web Security Space",
+    "decoys": [
+      "Kaspersky Password Manager",
+      "Bitdefender VPN"
+    ],
+    "counted_antiviruses": [
+      "Dr.Web Security Space"
+    ]
+  },
+  "inv-5246": {
+    "pair": 28,
+    "profile": "development",
+    "antivirus": null,
+    "decoys": [
+      "Kaspersky Password Manager",
+      "Bitdefender VPN"
+    ],
+    "counted_antiviruses": []
+  },
+  "inv-8705": {
+    "pair": 29,
+    "profile": "operations",
+    "antivirus": "Avira Free Antivirus",
+    "decoys": [
+      "Comodo Firewall"
+    ],
+    "counted_antiviruses": [
+      "Avira Free Antivirus"
+    ]
+  },
+  "inv-1853": {
+    "pair": 29,
+    "profile": "operations",
+    "antivirus": null,
+    "decoys": [
+      "Comodo Firewall"
+    ],
+    "counted_antiviruses": []
+  },
+  "inv-2806": {
+    "pair": 30,
+    "profile": "support",
+    "antivirus": "Kaspersky Endpoint Security для Windows",
+    "decoys": [
+      "Avast Secure Browser"
+    ],
+    "counted_antiviruses": [
+      "Kaspersky Endpoint Security для Windows"
+    ]
+  },
+  "inv-3470": {
+    "pair": 30,
+    "profile": "support",
+    "antivirus": null,
+    "decoys": [
+      "Avast Secure Browser"
+    ],
+    "counted_antiviruses": []
+  },
+  "inv-5383": {
+    "pair": 31,
+    "profile": "design",
+    "antivirus": "ESET Endpoint Security",
+    "decoys": [
+      "Norton Password Manager",
+      "Norton Secure VPN"
+    ],
+    "counted_antiviruses": [
+      "ESET Endpoint Security"
+    ]
+  },
+  "inv-2992": {
+    "pair": 31,
+    "profile": "design",
+    "antivirus": null,
+    "decoys": [
+      "Norton Password Manager",
+      "Norton Secure VPN"
+    ],
+    "counted_antiviruses": []
+  },
+  "inv-1354": {
+    "pair": 32,
+    "profile": "engineering",
+    "antivirus": "AVG AntiVirus FREE",
+    "decoys": [
+      "Kaspersky Password Manager",
+      "Bitdefender VPN"
+    ],
+    "counted_antiviruses": [
+      "AVG AntiVirus FREE"
+    ]
+  },
+  "inv-7625": {
+    "pair": 32,
+    "profile": "engineering",
+    "antivirus": null,
+    "decoys": [
+      "Kaspersky Password Manager",
+      "Bitdefender VPN"
+    ],
+    "counted_antiviruses": []
+  },
+  "inv-1556": {
+    "pair": 33,
+    "profile": "development",
+    "antivirus": "Malwarebytes Premium",
+    "decoys": [
+      "Avira Phantom VPN"
+    ],
+    "counted_antiviruses": [
+      "Malwarebytes Premium"
+    ]
+  },
+  "inv-1412": {
+    "pair": 33,
+    "profile": "development",
+    "antivirus": null,
+    "decoys": [
+      "Avira Phantom VPN"
+    ],
+    "counted_antiviruses": []
+  },
+  "inv-1741": {
+    "pair": 34,
+    "profile": "operations",
+    "antivirus": "360 Total Security",
+    "decoys": [
+      "Norton Password Manager",
+      "Norton Secure VPN"
+    ],
+    "counted_antiviruses": [
+      "360 Total Security"
+    ]
+  },
+  "inv-9967": {
+    "pair": 34,
+    "profile": "operations",
+    "antivirus": null,
+    "decoys": [
+      "Norton Password Manager",
+      "Norton Secure VPN"
+    ],
+    "counted_antiviruses": []
+  },
+  "inv-5733": {
+    "pair": 35,
+    "profile": "support",
+    "antivirus": "Bitdefender Antivirus Plus",
+    "decoys": [
+      "Kaspersky Password Manager",
+      "Bitdefender VPN"
+    ],
+    "counted_antiviruses": [
+      "Bitdefender Antivirus Plus"
+    ]
+  },
+  "inv-9202": {
+    "pair": 35,
+    "profile": "support",
+    "antivirus": null,
+    "decoys": [
+      "Kaspersky Password Manager",
+      "Bitdefender VPN"
+    ],
+    "counted_antiviruses": []
+  },
+  "inv-8776": {
+    "pair": 36,
+    "profile": "design",
+    "antivirus": "Comodo Antivirus",
+    "decoys": [
+      "Avira Phantom VPN"
+    ],
+    "counted_antiviruses": [
+      "Comodo Antivirus"
+    ]
+  },
+  "inv-1896": {
+    "pair": 36,
+    "profile": "design",
+    "antivirus": null,
+    "decoys": [
+      "Avira Phantom VPN"
+    ],
+    "counted_antiviruses": []
+  },
+  "inv-8922": {
+    "pair": 37,
+    "profile": "engineering",
+    "antivirus": "Panda Dome Antivirus",
+    "decoys": [
+      "Yandex Browser"
+    ],
+    "counted_antiviruses": [
+      "Panda Dome Antivirus"
+    ]
+  },
+  "inv-6196": {
+    "pair": 37,
+    "profile": "engineering",
+    "antivirus": null,
+    "decoys": [
+      "Yandex Browser"
+    ],
+    "counted_antiviruses": []
+  },
+  "inv-1598": {
+    "pair": 38,
+    "profile": "development",
+    "antivirus": "Avast Free Antivirus",
+    "decoys": [],
+    "counted_antiviruses": [
+      "Avast Free Antivirus"
+    ]
+  },
+  "inv-2507": {
+    "pair": 38,
+    "profile": "development",
+    "antivirus": null,
+    "decoys": [],
+    "counted_antiviruses": []
+  },
+  "inv-8447": {
+    "pair": 39,
+    "profile": "operations",
+    "antivirus": "McAfee AntiVirus",
+    "decoys": [],
+    "counted_antiviruses": [
+      "McAfee AntiVirus"
+    ]
+  },
+  "inv-1951": {
+    "pair": 39,
+    "profile": "operations",
+    "antivirus": null,
+    "decoys": [],
+    "counted_antiviruses": []
+  },
+  "inv-8039": {
+    "pair": 40,
+    "profile": "support",
+    "antivirus": "ESET NOD32 Antivirus",
+    "decoys": [],
+    "counted_antiviruses": [
+      "ESET NOD32 Antivirus"
+    ]
+  },
+  "inv-8719": {
+    "pair": 40,
+    "profile": "support",
+    "antivirus": null,
+    "decoys": [],
+    "counted_antiviruses": []
+  }
+}

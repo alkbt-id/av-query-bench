@@ -1,0 +1,162 @@
+[
+  {
+    "software": "ESET Endpoint Security",
+    "category": "av",
+    "reason": "Защита рабочих станций с антивирусным компонентом"
+  },
+  {
+    "software": "Антивирус Касперского",
+    "category": "av",
+    "reason": "Русскоязычное название антивируса"
+  },
+  {
+    "software": "Bitdefender Antivirus Plus",
+    "category": "av",
+    "reason": "Антивирус в линейке Bitdefender"
+  },
+  {
+    "software": "Dr.Web Security Space",
+    "category": "av",
+    "reason": "Антивирусный пакет без слова Antivirus в названии"
+  },
+  {
+    "software": "Avast Free Antivirus",
+    "category": "av",
+    "reason": "Антивирус в линейке Avast"
+  },
+  {
+    "software": "AVG AntiVirus FREE",
+    "category": "av",
+    "reason": "Антивирус в линейке AVG"
+  },
+  {
+    "software": "ESET NOD32 Antivirus",
+    "category": "av",
+    "reason": "Антивирус в линейке ESET"
+  },
+  {
+    "software": "Avira Free Antivirus",
+    "category": "av",
+    "reason": "Антивирус в линейке Avira"
+  },
+  {
+    "software": "Trend Micro Antivirus+ Security",
+    "category": "av",
+    "reason": "Антивирус в линейке Trend Micro"
+  },
+  {
+    "software": "Panda Dome Antivirus",
+    "category": "av",
+    "reason": "Антивирус в линейке Panda"
+  },
+  {
+    "software": "McAfee AntiVirus",
+    "category": "av",
+    "reason": "Антивирус в линейке McAfee"
+  },
+  {
+    "software": "Malwarebytes Premium",
+    "category": "av",
+    "reason": "Защита от вредоносных программ в реальном времени"
+  },
+  {
+    "software": "Symantec Endpoint Protection",
+    "category": "av",
+    "reason": "Защита рабочих станций с антивирусным компонентом"
+  },
+  {
+    "software": "360 Total Security",
+    "category": "av",
+    "reason": "Антивирусный пакет с числом 360 в названии"
+  },
+  {
+    "software": "ClamWin Free Antivirus",
+    "category": "av",
+    "reason": "Антивирус с общим словом Antivirus и отдельным брендом"
+  },
+  {
+    "software": "NordVPN",
+    "category": "other",
+    "reason": "Обычный VPN для контрольного сравнения"
+  },
+  {
+    "software": "Kaspersky Password Manager",
+    "category": "other",
+    "reason": "Менеджер паролей бренда Kaspersky"
+  },
+  {
+    "software": "Avast Secure Browser",
+    "category": "other",
+    "reason": "Браузер бренда Avast"
+  },
+  {
+    "software": "Bitdefender VPN",
+    "category": "other",
+    "reason": "VPN бренда Bitdefender"
+  },
+  {
+    "software": "Norton Password Manager",
+    "category": "other",
+    "reason": "Менеджер паролей бренда Norton"
+  },
+  {
+    "software": "Sophos Connect",
+    "category": "other",
+    "reason": "VPN-клиент бренда Sophos"
+  },
+  {
+    "software": "Avira Phantom VPN",
+    "category": "other",
+    "reason": "VPN бренда Avira"
+  },
+  {
+    "software": "AVG Secure VPN",
+    "category": "other",
+    "reason": "VPN бренда AVG"
+  },
+  {
+    "software": "Norton Secure VPN",
+    "category": "other",
+    "reason": "VPN бренда Norton"
+  },
+  {
+    "software": "Symantec Management Agent",
+    "category": "other",
+    "reason": "Агент управления компьютерами бренда Symantec"
+  },
+  {
+    "software": "Panda Systems Management",
+    "category": "other",
+    "reason": "Платформа удалённого мониторинга и управления устройствами"
+  },
+  {
+    "software": "Yandex Browser",
+    "category": "other",
+    "reason": "Браузер со словом Yandex"
+  },
+  {
+    "software": "Autodesk Fusion 360",
+    "category": "other",
+    "reason": "САПР с числом 360 в названии"
+  },
+  {
+    "software": "Comodo Firewall",
+    "category": "other",
+    "reason": "Брандмауэр бренда Comodo"
+  },
+  {
+    "software": "Google Chrome",
+    "category": "other",
+    "reason": "Обычный браузер для контрольного сравнения"
+  },
+  {
+    "software": "Symantec Endpoint Protection Manager",
+    "category": "av",
+    "reason": "Сервер управления антивирусными клиентами, учитываемый в эталоне v2"
+  },
+  {
+    "software": "Panda Endpoint Protection",
+    "category": "av",
+    "reason": "Защита рабочих станций Panda с антивирусным компонентом"
+  }
+]
