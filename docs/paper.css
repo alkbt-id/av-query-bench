@@ -37,17 +37,21 @@ article > section > aside,
   letter-spacing: -.035em;
   text-wrap: balance;
 }
-.paperhead .abstract {
+.tldr {
   max-width: var(--measure);
-  margin: 0 0 .8rem;
-  font: 1.12rem/1.6 var(--serif);
+  padding: .85rem clamp(.8rem, 2vw, 1.15rem);
+  border-inline-start: 2px solid var(--teal);
+  background: var(--panel);
+  font: clamp(1rem, 2vw, 1.08rem)/1.5 var(--serif);
 }
-.paperhead .abstract strong { font: 700 .9em var(--sans); }
-.paperhead .keywords {
-  max-width: var(--measure);
-  color: var(--muted);
-  font: .8rem/1.55 var(--sans);
+.tldr h2 {
+  margin: 0 0 .45rem;
+  color: var(--teal);
+  font: 700 .78rem/1.4 var(--mono);
+  letter-spacing: .045em;
 }
+.tldr p { margin: 0 0 .45rem; }
+.tldr p:last-child { margin-bottom: 0; }
 
 article > section {
   grid-template-columns: minmax(0, 8rem) minmax(0, 1fr);
