@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 420" role="img" aria-label="Иллюстрация: ЭЛТ-монитор с отметками и увеличительное стекло">
+  <defs>
+    <pattern id="ink" width="5" height="5" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r=".78" fill="#142a28"/>
+      <circle cx="3.5" cy="3.5" r=".52" fill="#142a28"/>
+    </pattern>
+    <pattern id="paper" width="6" height="6" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r=".75" fill="#f6f4ed"/>
+      <circle cx="4" cy="4" r=".54" fill="#f6f4ed"/>
+    </pattern>
+    <clipPath id="glass">
+      <ellipse cx="351" cy="230" rx="79" ry="88" transform="rotate(22 351 230)"/>
+    </clipPath>
+  </defs>
+
+  <g fill="none" stroke="#197365" stroke-width="1" opacity=".55">
+    <path d="M24 69h27m-13-13v26M454 64h34m-17-17v34M51 364h30m-15-15v30m391-16h27m-14-14v28"/>
+    <circle cx="471" cy="64" r="11"/>
+    <circle cx="66" cy="364" r="9"/>
+    <path d="M61 111h25m-25 0v27m369-30h38v25M92 362v21h42m275-18v17h36" stroke-dasharray="2 5"/>
+    <path d="M36 317l130 61 273-48M72 316l77 36m-19 21 263-48" stroke-dasharray="1 5"/>
+  </g>
+  <path d="m39 309 143-64 266 63-246 69Z" fill="url(#ink)" opacity=".2"/>
+
+  <g stroke="#142a28" stroke-width="2.6" stroke-linejoin="round">
+    <path d="m123 264 111-26 100 34-111 39-100-30Z" fill="#d5c9a9"/>
+    <path d="m123 264 100 29 111-21v14l-111 34-100-31Z" fill="#b2a789"/>
+    <path d="m153 229 82-17 61 20-5 37-64 18-75-24Z" fill="#e3d6b8"/>
+    <path d="m227 241 69-9-5 37-64 18Z" fill="#b2a789"/>
+    <path d="m86 93 65-37 183 21 39 37-12 115-65 39-199-32Z" fill="#e8dec2"/>
+    <path d="m316 110 57 4-12 115-65 39 11-122Z" fill="#c1b491"/>
+    <path d="m86 93 65-37 183 21 39 37-57 18Z" fill="#f1e9d3"/>
+    <path d="m87 102 228 28-18 137-200-30Z" fill="#d9cbaa"/>
+    <path d="m102 115 192 23-13 94-172-25Z" fill="#a99d7e"/>
+    <path d="m109 122 176 21-12 81-158-23Z" fill="#142a28"/>
+    <path d="M120 130q65 4 148 20 9 2 8 12l-6 47q-1 8-11 7l-128-19q-12-2-13-12l-2-43q-1-9 4-12Z" fill="#197365"/>
+    <path d="M120 130q65 4 148 20 9 2 8 12l-6 47q-1 8-11 7l-128-19q-12-2-13-12l-2-43q-1-9 4-12Z" fill="url(#paper)" opacity=".24" stroke="none"/>
+    <path d="m104 222 180 26m-171-31 75 11m-72 7 75 11m34-6 19 3" stroke-width="1.15"/>
+    <path d="m331 147 28-13m-29 21 28-13m-29 21 28-13m-29 21 27-13m-29 21 27-13m-27 21 26-13m-27 21 26-13m-27 21 26-13" stroke-width="2"/>
+    <path d="m306 239 50-26-2 12-49 29Z" fill="url(#ink)" stroke="none"/>
+    <path d="m155 63 171 20 14 12-171-21Z" fill="url(#ink)" opacity=".4" stroke="none"/>
+    <ellipse cx="261" cy="244" rx="4" ry="3" fill="#c84527" stroke-width="1"/>
+  </g>
+
+  <g transform="matrix(1 .131 .04 .75 133 144)" fill="none" stroke="#f6f4ed" stroke-width="3.5" stroke-linecap="square">
+    <path d="m0 6 4 4 8-9m-12 26 4 4 8-9m-12 25 4 4 8-9M24 7h74M24 28h53M24 49h65"/>
+  </g>
+
+  <g stroke="#142a28" stroke-width="2.4" stroke-linejoin="round">
+    <path d="m98 270 215 28-23 43-234-35Z" fill="#eee2c4"/>
+    <path d="m56 306 234 35 23-43-2 15-18 37-236-35Z" fill="#b2a789"/>
+    <path d="m101 277 195 26-15 28-205-30Z" fill="#a99d7e"/>
+    <g transform="matrix(1 .14 -.68 .83 109 278)" fill="#eee2c4" stroke-width="1">
+      <path d="M0 0h14v6H0zm17 0h14v6H17zm17 0h14v6H34zm17 0h14v6H51zm17 0h14v6H68zm17 0h14v6H85zm17 0h14v6h-14zm17 0h14v6h-14zm17 0h14v6h-14zm23 0h12v6h-12zm15 0h12v6h-12z"/>
+      <path d="M0 9h12v6H0zm15 0h14v6H15zm17 0h14v6H32zm17 0h14v6H49zm17 0h14v6H66zm17 0h14v6H83zm17 0h14v6h-14zm17 0h14v6h-14zm17 0h16v6h-16zm25 0h12v6h-12zm15 0h12v6h-12z"/>
+      <path d="M0 18h19v6H0zm22 0h14v6H22zm17 0h14v6H39zm17 0h14v6H56zm17 0h14v6H73zm17 0h14v6H90zm17 0h14v6h-14zm17 0h26v6h-26zm35 0h12v6h-12zm15 0h12v6h-12z"/>
+      <path d="M0 27h18v6H0zm21 0h15v6H21zm18 0h72v6H39zm75 0h14v6h-14zm17 0h19v6h-19zm28 0h27v6h-27z"/>
+    </g>
+  </g>
+
+  <path d="m410 296 75 76q7 8-2 17l-7 6q-9 7-16-1l-69-82Z" fill="#142a28" stroke="#142a28" stroke-width="3"/>
+  <path d="m422 315 57 62q5 5 0 9" fill="none" stroke="#f6f4ed" stroke-width="2" opacity=".6"/>
+  <path d="m401 279 29 30-22 21-27-33Z" fill="#d0b78d" stroke="#142a28" stroke-width="3"/>
+  <path d="m404 289 19 22-7 6-20-23Z" fill="url(#ink)"/>
+
+  <ellipse cx="358" cy="235" rx="96" ry="105" transform="rotate(22 358 235)" fill="#142a28"/>
+  <ellipse cx="351" cy="230" rx="94" ry="104" transform="rotate(22 351 230)" fill="#c84527" stroke="#142a28" stroke-width="3.5"/>
+  <ellipse cx="351" cy="230" rx="79" ry="88" transform="rotate(22 351 230)" fill="#197365"/>
+  <g clip-path="url(#glass)">
+    <path d="m235 226 177-88 21 48-184 93Zm26 72 182-92 10 21-178 98Z" fill="#f6f4ed" opacity=".13"/>
+    <path d="M269 171h166v155H269Z" fill="url(#paper)" opacity=".38"/>
+    <g transform="translate(343 226) rotate(12) translate(-343 -226)">
+      <path d="M297 219h16v15h15v15h15v-15h15v-15h15v-15h15v15h-15v15h-15v15h-15v15h-15v-15h-15v-15h-16Z" fill="#142a28" transform="translate(3 5)"/>
+      <path d="M297 219h16v15h15v15h15v-15h15v-15h15v-15h15v15h-15v15h-15v15h-15v15h-15v-15h-15v-15h-16Z" fill="#f6f4ed"/>
+    </g>
+    <path d="M289 199q16-32 46-42m-53 58 3-8m107 74q-14 18-30 24" fill="none" stroke="#f6f4ed" stroke-width="2" stroke-linecap="round" opacity=".75"/>
+  </g>
+  <ellipse cx="351" cy="230" rx="79" ry="88" transform="rotate(22 351 230)" fill="none" stroke="#142a28" stroke-width="3"/>
+  <path d="M263 218c9-37 29-60 53-74m59 192c20-8 38-25 49-49" fill="none" stroke="#f6f4ed" stroke-width="2" stroke-linecap="round" opacity=".75"/>
+</svg>

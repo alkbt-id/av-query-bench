@@ -64,6 +64,7 @@ CLOUD = {
 }
 KEYS = {"openai": "OPENAI_API_KEY", "anthropic": "ANTHROPIC_API_KEY", "hf": "HF_API_KEY"}
 ENDPOINTS = {
+    "openrouter": ("openrouter.ai", "/api/v1/chat/completions"),
     "openai": ("api.openai.com", "/v1/responses"),
     "anthropic": ("api.anthropic.com", "/v1/messages"),
     "hf": ("router.huggingface.co", "/v1/chat/completions"),
@@ -115,8 +116,8 @@ def _request(provider, body=None):
     """
     host, path = ENDPOINTS[provider]
     headers = {}
-    if provider in KEYS:
-        key_name = KEYS[provider]
+    if provider in KEYS or provider == "openrouter":
+        key_name = "OPEN_ROUTER_API_KEY" if provider == "openrouter" else KEYS[provider]
         key = os.environ.get(key_name)
         if not key or not key.isascii() or any(not char.isprintable() or char.isspace() for char in key):
             raise RuntimeError(f"Missing or invalid {key_name}.")

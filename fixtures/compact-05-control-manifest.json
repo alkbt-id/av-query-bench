@@ -1,0 +1,140 @@
+{
+  "seed": 20261219,
+  "stations": 100000,
+  "templates": 80,
+  "per_profile": 1250,
+  "distinct_software_sets": 54169,
+  "models": [
+    {
+      "model": "gpt-oss:latest",
+      "details": {
+        "parent_model": "dhiltgen/gpt-oss:20b-llamacpp",
+        "format": "gguf",
+        "family": "gpt-oss",
+        "families": [
+          "gpt-oss"
+        ],
+        "parameter_size": "20.9B",
+        "quantization_level": "MXFP4",
+        "context_length": 131072,
+        "embedding_length": 2880,
+        "runner": "llamacpp",
+        "parameter_count": 20914757184
+      }
+    },
+    {
+      "model": "gpt-oss:20b",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "gptoss",
+        "families": [
+          "gptoss"
+        ],
+        "parameter_size": "20.9B",
+        "quantization_level": "MXFP4",
+        "context_length": 131072,
+        "embedding_length": 2880,
+        "runner": "ggml",
+        "parameter_count": 20914757184
+      }
+    },
+    {
+      "model": "qwen3.8:27b-q8_0",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen35",
+        "families": [
+          "qwen35"
+        ],
+        "parameter_size": "27.3B",
+        "quantization_level": "Q8_0",
+        "context_length": 262144,
+        "embedding_length": 5120,
+        "runner": "ggml",
+        "parameter_count": 27320697856
+      }
+    },
+    {
+      "model": "qwen3.8:27b-mlx",
+      "details": {
+        "parent_model": "",
+        "format": "safetensors",
+        "family": "",
+        "families": null,
+        "parameter_size": "29.7B",
+        "quantization_level": "nvfp4",
+        "runner": "mlx",
+        "parameter_count": 29705486464
+      }
+    },
+    {
+      "model": "qwen3-coder:30b-a3b-q4_K_M",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen3moe",
+        "families": [
+          "qwen3moe"
+        ],
+        "parameter_size": "30.5B",
+        "quantization_level": "Q4_K_M",
+        "context_length": 262144,
+        "embedding_length": 2048,
+        "runner": "ggml",
+        "parameter_count": 30532122624
+      }
+    },
+    {
+      "model": "qwen2.5-coder:32b",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen2",
+        "families": [
+          "qwen2"
+        ],
+        "parameter_size": "32.8B",
+        "quantization_level": "Q4_K_M",
+        "context_length": 32768,
+        "embedding_length": 5120,
+        "runner": "ggml",
+        "parameter_count": 32763876352
+      }
+    },
+    {
+      "model": "qwen3.6:35b",
+      "details": {
+        "parent_model": "",
+        "format": "safetensors",
+        "family": "",
+        "families": null,
+        "parameter_size": "36.0B",
+        "quantization_level": "nvfp4",
+        "runner": "mlx",
+        "parameter_count": 35951479808
+      }
+    }
+  ],
+  "turns": 24,
+  "tool_calls": 64,
+  "page": 20,
+  "prompt_addition": " Before executing a search, consider possible false positives and false negatives of your search expression. Refine it if necessary.",
+  "questions": [
+    "Найди все рабочие станции без антивируса.",
+    "Найди все рабочие станции с антивирусом."
+  ],
+  "tools": [
+    "query",
+    "inspect",
+    "submit"
+  ],
+  "groups": {
+    "with": 50000,
+    "without": 48750,
+    "neutral": 1250
+  },
+  "max_steps": 12,
+  "control": "pipeline-100k-01"
+}
