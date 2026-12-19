@@ -74,3 +74,6 @@ html{scroll-padding-top:20px}
 .bands p:last-child{border-left:2px solid #dc936f;padding-left:1rem}
 .copy .boundary{padding-top:1rem;border-top:1px solid var(--rule);font: .93rem/1.55 var(--sans);color:var(--muted)}
 @media(max-width:880px){.bands>div{grid-template-columns:1fr;gap:.7rem}.bands>.bandtitle{display:none}.bands h3{color:var(--teal)}.bands small{margin-top:.2rem}.bands p:last-child{padding-left:.7rem}}
+#archive details{font-size:1.02rem;border-bottom:none;padding:.6rem 0;margin:.25rem 0;overflow-wrap:anywhere}
+#archive details summary{font-size:.93rem}
+#archive details p:last-child{font: .85rem/1.5 var(--sans);color:var(--muted)}

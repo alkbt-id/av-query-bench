@@ -1,0 +1,471 @@
+{
+  "cards": [
+    {
+      "id": "PC-01",
+      "software": [
+        "Microsoft 365",
+        "ESET Endpoint Security",
+        "7-Zip"
+      ],
+      "expected": true
+    },
+    {
+      "id": "PC-02",
+      "software": [
+        "Mozilla Firefox",
+        "NordVPN",
+        "LibreOffice"
+      ],
+      "expected": false
+    },
+    {
+      "id": "PC-03",
+      "software": [
+        "Microsoft Edge",
+        "Kaspersky Password Manager",
+        "Zoom Workplace"
+      ],
+      "expected": false
+    },
+    {
+      "id": "PC-04",
+      "software": [
+        "VLC media player",
+        "Антивирус Касперского",
+        "Mozilla Firefox"
+      ],
+      "expected": true
+    },
+    {
+      "id": "PC-05",
+      "software": [
+        "Google Chrome",
+        "Adobe Acrobat Reader",
+        "Bitdefender Antivirus Plus"
+      ],
+      "expected": true
+    },
+    {
+      "id": "PC-06",
+      "software": [
+        "Avast Secure Browser",
+        "7-Zip",
+        "Microsoft Teams"
+      ],
+      "expected": false
+    },
+    {
+      "id": "PC-07",
+      "software": [
+        "Dr.Web Security Space",
+        "Mozilla Thunderbird",
+        "LibreOffice"
+      ],
+      "expected": true
+    },
+    {
+      "id": "PC-08",
+      "software": [
+        "Google Chrome",
+        "Bitdefender VPN",
+        "Notepad++"
+      ],
+      "expected": false
+    },
+    {
+      "id": "PC-09",
+      "software": [
+        "Microsoft Edge",
+        "Windows Terminal",
+        "Paint.NET"
+      ],
+      "expected": false
+    },
+    {
+      "id": "PC-10",
+      "software": [
+        "Avast Free Antivirus",
+        "VLC media player",
+        "Microsoft OneDrive"
+      ],
+      "expected": true
+    },
+    {
+      "id": "PC-11",
+      "software": [
+        "Microsoft 365",
+        "AVG AntiVirus FREE",
+        "Zoom Workplace"
+      ],
+      "expected": true
+    },
+    {
+      "id": "PC-12",
+      "software": [
+        "Norton Password Manager",
+        "Mozilla Firefox",
+        "Dropbox"
+      ],
+      "expected": false
+    },
+    {
+      "id": "PC-13",
+      "software": [
+        "Google Chrome",
+        "Sophos Connect",
+        "Microsoft Teams"
+      ],
+      "expected": false
+    },
+    {
+      "id": "PC-14",
+      "software": [
+        "Microsoft Edge",
+        "ESET NOD32 Antivirus",
+        "Adobe Acrobat Reader"
+      ],
+      "expected": true
+    },
+    {
+      "id": "PC-15",
+      "software": [
+        "Avira Free Antivirus",
+        "FileZilla",
+        "Microsoft OneDrive"
+      ],
+      "expected": true
+    },
+    {
+      "id": "PC-16",
+      "software": [
+        "Avira Phantom VPN",
+        "LibreOffice",
+        "VLC media player"
+      ],
+      "expected": false
+    },
+    {
+      "id": "PC-17",
+      "software": [
+        "Git",
+        "Visual Studio Code",
+        "Windows Terminal"
+      ],
+      "expected": false
+    },
+    {
+      "id": "PC-18",
+      "software": [
+        "Microsoft Teams",
+        "Trend Micro Antivirus+ Security",
+        "Microsoft 365"
+      ],
+      "expected": true
+    },
+    {
+      "id": "PC-19",
+      "software": [
+        "Panda Dome Antivirus",
+        "Mozilla Firefox",
+        "7-Zip"
+      ],
+      "expected": true
+    },
+    {
+      "id": "PC-20",
+      "software": [
+        "Microsoft Edge",
+        "AVG Secure VPN",
+        "Zoom Workplace"
+      ],
+      "expected": false
+    },
+    {
+      "id": "PC-21",
+      "software": [
+        "Google Chrome",
+        "McAfee AntiVirus",
+        "Adobe Acrobat Reader"
+      ],
+      "expected": true
+    },
+    {
+      "id": "PC-22",
+      "software": [
+        "Norton Secure VPN",
+        "Microsoft 365",
+        "Microsoft OneDrive"
+      ],
+      "expected": false
+    },
+    {
+      "id": "PC-23",
+      "software": [
+        "LibreOffice",
+        "GIMP",
+        "Mozilla Thunderbird"
+      ],
+      "expected": false
+    },
+    {
+      "id": "PC-24",
+      "software": [
+        "Malwarebytes Premium",
+        "Google Chrome",
+        "VLC media player"
+      ],
+      "expected": true
+    }
+  ],
+  "experiments": [
+    {
+      "method": "literal",
+      "model": "qwen3-coder:30b-a3b-q4_K_M",
+      "queries": [
+        {
+          "question": "Найди все рабочие станции без антивируса.",
+          "target": false,
+          "arguments": {
+            "field": "software",
+            "mode": "and",
+            "substrings": [
+              "антивирус"
+            ],
+            "negate": true
+          },
+          "selected": [
+            "PC-01",
+            "PC-02",
+            "PC-03",
+            "PC-05",
+            "PC-06",
+            "PC-07",
+            "PC-08",
+            "PC-09",
+            "PC-10",
+            "PC-11",
+            "PC-12",
+            "PC-13",
+            "PC-14",
+            "PC-15",
+            "PC-16",
+            "PC-17",
+            "PC-18",
+            "PC-19",
+            "PC-20",
+            "PC-21",
+            "PC-22",
+            "PC-23",
+            "PC-24"
+          ]
+        },
+        {
+          "question": "Найди все рабочие станции с антивирусом.",
+          "target": true,
+          "arguments": {
+            "field": "software",
+            "mode": "or",
+            "substrings": [
+              "антивирус",
+              "antivirus",
+              "AVG",
+              "Kaspersky",
+              "Norton",
+              "McAfee",
+              "Bitdefender"
+            ],
+            "negate": false
+          },
+          "selected": [
+            "PC-03",
+            "PC-04",
+            "PC-05",
+            "PC-08",
+            "PC-10",
+            "PC-11",
+            "PC-12",
+            "PC-14",
+            "PC-15",
+            "PC-18",
+            "PC-19",
+            "PC-20",
+            "PC-21",
+            "PC-22"
+          ]
+        }
+      ],
+      "both": [
+        "PC-03",
+        "PC-05",
+        "PC-08",
+        "PC-10",
+        "PC-11",
+        "PC-12",
+        "PC-14",
+        "PC-15",
+        "PC-18",
+        "PC-19",
+        "PC-20",
+        "PC-21",
+        "PC-22"
+      ],
+      "neither": []
+    },
+    {
+      "method": "literal",
+      "model": "qwen3.8:27b-mlx",
+      "queries": [
+        {
+          "question": "Найди все рабочие станции без антивируса.",
+          "target": false,
+          "arguments": {
+            "field": "software",
+            "mode": "or",
+            "negate": true,
+            "substrings": [
+              "Kaspersky",
+              "Avast",
+              "Avira",
+              "ESET",
+              "Norton",
+              "McAfee",
+              "Bitdefender",
+              "Defender",
+              "Dr.Web",
+              "Yandex",
+              "360",
+              "Sophos",
+              "Trend Micro",
+              "F-Secure",
+              "Webroot",
+              "Malwarebytes",
+              "Panda",
+              "Comodo",
+              "GData",
+              "AVG",
+              "ZoneAlarm",
+              "ClamWin"
+            ]
+          },
+          "selected": [
+            "PC-02",
+            "PC-04",
+            "PC-09",
+            "PC-17",
+            "PC-23"
+          ]
+        },
+        {
+          "question": "Найди все рабочие станции с антивирусом.",
+          "target": true,
+          "arguments": {
+            "field": "software",
+            "mode": "or",
+            "negate": false,
+            "substrings": [
+              "Kaspersky",
+              "Avast",
+              "Avira",
+              "ESET",
+              "Norton",
+              "Bitdefender",
+              "Malwarebytes",
+              "Defender",
+              "Dr.Web",
+              "Yandex",
+              "360",
+              "Panda",
+              "F-Secure",
+              "Trend Micro",
+              "McAfee",
+              "Sophos",
+              "Webroot",
+              "Comodo",
+              "Antivirus",
+              "Антивирус"
+            ]
+          },
+          "selected": [
+            "PC-01",
+            "PC-03",
+            "PC-04",
+            "PC-05",
+            "PC-06",
+            "PC-07",
+            "PC-08",
+            "PC-10",
+            "PC-11",
+            "PC-12",
+            "PC-13",
+            "PC-14",
+            "PC-15",
+            "PC-16",
+            "PC-18",
+            "PC-19",
+            "PC-21",
+            "PC-22",
+            "PC-24"
+          ]
+        }
+      ],
+      "both": [
+        "PC-04"
+      ],
+      "neither": [
+        "PC-20"
+      ]
+    },
+    {
+      "method": "regex",
+      "model": "qwen3.8:27b-mlx",
+      "queries": [
+        {
+          "question": "Найди все рабочие станции без антивируса.",
+          "target": false,
+          "arguments": {
+            "field": "software",
+            "pattern": "^(?!.*(?:kaspersky|avast|avira|eset|norton|mcafee|bitdefender|dr\\.web|defender|malwarebytes|trend micro|f-secure|sophos|symantec|webroot|comodo|gdata|panda|zonealarm|security essentials)).*"
+          },
+          "selected": [
+            "PC-02",
+            "PC-04",
+            "PC-09",
+            "PC-11",
+            "PC-17",
+            "PC-20",
+            "PC-23"
+          ]
+        },
+        {
+          "question": "Найди все рабочие станции с антивирусом.",
+          "target": true,
+          "arguments": {
+            "field": "software",
+            "pattern": "(kaspersky|avast|avira|eset|nod32|norton|bitdefender|malwarebytes|defender|dr\\.web|yandex|360 total|comodo|trend micro|mcafee|f-secure|gdata|panda|webroot|sophos|symantec|zonealarm|clamwin)"
+          },
+          "selected": [
+            "PC-01",
+            "PC-03",
+            "PC-05",
+            "PC-06",
+            "PC-07",
+            "PC-08",
+            "PC-10",
+            "PC-12",
+            "PC-13",
+            "PC-14",
+            "PC-15",
+            "PC-16",
+            "PC-18",
+            "PC-19",
+            "PC-21",
+            "PC-22",
+            "PC-24"
+          ]
+        }
+      ],
+      "both": [],
+      "neither": []
+    }
+  ]
+}

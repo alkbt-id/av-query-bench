@@ -1,0 +1,181 @@
+:root {
+  --paper: #fcfdff;
+  --ink: #172238;
+  --muted: #4d5e75;
+  --rule: #d6dfeb;
+  --teal: #254da3;
+  --red: #963e32;
+  --panel: #f2f6fc;
+  --mono: ui-monospace, "SF Mono", Consolas, monospace;
+  --measure: 47rem;
+}
+
+.wrap { width: min(66rem, calc(100% - 4rem)); }
+header.wrap {
+  min-height: 3.75rem;
+  border-color: var(--rule);
+  font-size: .78rem;
+}
+header nav a { color: var(--muted); }
+header .repo { white-space: nowrap; }
+
+.paperhead {
+  padding: clamp(2rem, 5vw, 4rem) 0 2rem;
+  border-bottom: 2px solid var(--ink);
+}
+.paperhead .kicker,
+article > section > aside,
+.copy .label,
+.matrix .run {
+  font: 650 .72rem/1.55 var(--mono);
+  letter-spacing: .045em;
+}
+.paperhead h1 {
+  max-width: 56rem;
+  margin: .6rem 0 1.15rem;
+  font: 730 clamp(1.9rem, 4.5vw, 3.25rem)/1.12 var(--sans);
+  letter-spacing: -.035em;
+  text-wrap: balance;
+}
+.paperhead .abstract {
+  max-width: var(--measure);
+  margin: 0 0 .8rem;
+  font: 1.12rem/1.6 var(--serif);
+}
+.paperhead .abstract strong { font: 700 .9em var(--sans); }
+.paperhead .keywords {
+  max-width: var(--measure);
+  color: var(--muted);
+  font: .8rem/1.55 var(--sans);
+}
+
+article > section {
+  grid-template-columns: minmax(0, 8rem) minmax(0, 1fr);
+  gap: clamp(1rem, 3vw, 2rem);
+  padding-block: clamp(1.6rem, 3.8vw, 2.7rem);
+}
+article > section > aside {
+  padding-top: .35rem;
+  color: var(--teal);
+  overflow-wrap: anywhere;
+}
+.copy {
+  max-width: var(--measure);
+  font: 1.125rem/1.62 var(--serif);
+  overflow-wrap: break-word;
+}
+.wide > .copy > :is(p, ul, ol) { max-width: var(--measure); }
+.copy h2, .copy h3 {
+  font-family: var(--sans);
+  font-weight: 700;
+  line-height: 1.24;
+  letter-spacing: -.022em;
+  text-wrap: pretty;
+}
+.copy h2 { font-size: clamp(1.42rem, 2.8vw, 2rem); }
+.copy h3 { font-size: clamp(1.1rem, 2vw, 1.35rem); }
+.copy pre { background: var(--panel); }
+.copy figcaption { font-size: .79rem; }
+
+.copy .bands, .copy .matrix {
+  margin-block: 1.15rem 1.45rem;
+  border-top: 2px solid var(--teal);
+}
+.bands > div { padding-block: .85rem; gap: 1.15rem; }
+.bands p { font-size: 1.05rem; }
+.bands p:last-child { border-color: var(--rule); }
+.matrix summary, .matrix details[open] summary { padding-block: .75rem; }
+.matrix .note { font-size: 1.065rem; }
+.score::after {
+  background: linear-gradient(to right, var(--teal) var(--f, 100%), var(--rule) var(--f, 100%));
+}
+.score.low::after {
+  background: linear-gradient(to right, var(--red) var(--f), var(--rule) var(--f));
+}
+
+.tablewrap {
+  max-width: 100%;
+  overflow-x: auto;
+  margin-block: 1.2rem;
+}
+.trace {
+  width: 100%;
+  min-width: 35rem;
+  border-collapse: collapse;
+  font: .85rem/1.45 var(--sans);
+  font-variant-numeric: tabular-nums;
+}
+.trace caption {
+  padding-bottom: .55rem;
+  color: var(--muted);
+  text-align: left;
+  font-weight: 600;
+}
+.trace :is(th, td) {
+  padding: .55rem .65rem;
+  border-bottom: 1px solid var(--rule);
+  text-align: left;
+  vertical-align: top;
+}
+.trace thead th {
+  background: var(--panel);
+  border-top: 2px solid var(--teal);
+}
+.trace .failure { background: #fcf4f1; }
+.trace .failure strong { color: var(--red); }
+
+.copy .diagram { margin-block: 1.3rem; }
+.diagram .flow {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) auto minmax(0, 1fr);
+  gap: .6rem;
+  align-items: center;
+  font: .91rem/1.4 var(--sans);
+  text-align: center;
+}
+.flow > b {
+  display: grid;
+  align-content: center;
+  min-height: 4.75rem;
+  padding: .6rem;
+  border: 1px solid var(--rule);
+  background: var(--panel);
+}
+.flow small {
+  display: block;
+  color: var(--muted);
+  font-size: .75rem;
+  font-weight: 500;
+}
+.flow > span { color: var(--teal); font: 1.2rem var(--mono); }
+
+.copy .sequence {
+  margin-block: 1.15rem;
+  padding: .9rem 1rem;
+  border: 1px solid var(--rule);
+  background: var(--panel);
+  color: var(--ink);
+  font-size: .87rem;
+}
+.sequence li::before, .sequence b { color: var(--teal); }
+.sequence .miss, .record strong { color: var(--red); }
+.copy .record {
+  padding-block: .85rem;
+  border-color: var(--rule);
+}
+.copy .record ul { font-size: .85rem; }
+.record div span { margin-inline-start: .65rem; }
+
+@media (max-width: 760px) {
+  .wrap { width: calc(100% - 2rem); }
+  article > section { grid-template-columns: minmax(0, 1fr); gap: .45rem; }
+  article > section > aside { padding: 0; }
+  .copy { font-size: 1.065rem; }
+  .bands > div { gap: .6rem; }
+}
+
+@media (max-width: 480px) {
+  .diagram .flow { grid-template-columns: minmax(0, 1fr); gap: .3rem; }
+  .flow > b { min-height: 0; }
+  .flow > span { transform: rotate(90deg); }
+}
